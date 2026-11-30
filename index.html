@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050b18" />
+    <meta name="description" content="BADR AL-SHARABI BTX Host — a refined PlayStation technology interface." />
+    <title>BADR AL-SHARABI | BTX Host</title>
+    <link rel="icon" href="data:," />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Orbitron:wght@500;600;700;800&amp;display=swap" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="app">
+  <canvas class="particle-field" id="particle-field" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="topbar">
+    <button class="installer-trigger" id="installer-trigger" type="button"><span class="installer-icon">⌁</span><span>تثبيت الهوست أوفلاين</span></button>
+    <div class="brand-mark"><span class="brand-dot"></span> BTX / HOST <span class="brand-divider"></span> 01</div>
+    <button class="about-trigger" id="about-trigger" data-action="about" type="button" aria-haspopup="dialog" aria-controls="about-modal">
+      <span>من نحن</span><span class="trigger-arrow">↗</span>
+    </button>
+  </header>
+
+  <main class="shell">
+    <section class="hero-panel">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> PRIVATE SYSTEM INTERFACE <span class="eyebrow-line"></span></p>
+        <div class="logo-orbit">
+          <div class="orbit-ring orbit-ring-one"></div>
+          <div class="orbit-ring orbit-ring-two"></div>
+          <div class="logo-frame">
+            <img class="logo-image" id="logo-image" src="./file_00000000d7f081fa82a2c73cc01eb5f3.png" alt="Badr Al-Sharabi BTX emblem" />
+            <span class="logo-fallback" id="logo-fallback">BTX</span>
+          </div>
+        </div>
+        <h1>BADR <span>AL-SHARABI</span></h1>
+        <p class="subtitle">PLAYSTATION <i>•</i> TECH <i>•</i> DEVELOPMENT</p>
+      </div>
+
+      <section class="firmware-section" aria-labelledby="firmware-title">
+        <div class="section-heading">
+          <div><p class="section-kicker">SELECT YOUR CHANNEL</p><h2 id="firmware-title">Firmware <em>Library</em></h2></div>
+          <span class="section-count">05 / 05</span>
+        </div>
+        <div class="firmware-grid" id="firmware-grid">
+          
+            <button class="firmware-card" type="button" data-action="firmware-1" data-bundle="v2.4b18.5" data-label="FW 7.00 — 11.50" aria-pressed="false">
+              <span class="card-number">01</span>
+              <span class="card-label">FW 7.00 — 11.50</span>
+              <span class="card-note">Stable channel<span class="card-arrow">↗</span></span>
+            </button>
+            <button class="firmware-card" type="button" data-action="firmware-2" data-bundle="v2.4b18" data-label="FW 10.50 — 10.71" aria-pressed="false">
+              <span class="card-number">02</span>
+              <span class="card-label">FW 10.50 — 10.71</span>
+              <span class="card-note">Core channel<span class="card-arrow">↗</span></span>
+            </button>
+            <button class="firmware-card is-featured" type="button" data-action="firmware-3" data-bundle="v2.4b18.7" data-label="FW 12.50 — 12.52" aria-pressed="false">
+              <span class="card-number">03</span>
+              <span class="card-label">FW 12.50 — 12.52</span>
+              <span class="card-note">Current channel<span class="card-arrow">↗</span></span>
+            </button>
+            <button class="firmware-card" type="button" data-action="firmware-4" data-bundle="v2.4b18.9" data-label="FW 13.00" aria-pressed="false">
+              <span class="card-number">04</span>
+              <span class="card-label">FW 13.00</span>
+              <span class="card-note">Precision channel<span class="card-arrow">↗</span></span>
+            </button>
+            <button class="firmware-card" type="button" data-action="firmware-5" data-bundle="v2.4b18.11" data-label="FW 13.52" aria-pressed="false">
+              <span class="card-number">05</span>
+              <span class="card-label">FW 13.52</span>
+              <span class="card-note">Latest channel<span class="card-arrow">↗</span></span>
+            </button>
+          
+        </div>
+      </section>
+
+    </section>
+    <footer class="footer-note"><span>BTX HOST SYSTEM</span><span>DESIGNED FOR FOCUS <i>•</i> BUILT FOR CONTROL</span><span>© 2025</span></footer>
+  </main>
+  <div class="channel-overlay" id="channel-overlay" aria-hidden="true"><div class="telemetry-core"><span class="telemetry-label">CHANNEL PREVIEW</span><strong id="preview-label">BTX</strong><span class="telemetry-caption">SAFE INTERFACE TRANSITION</span></div><div class="laser-line"></div><div class="telemetry-bars"><i></i><i></i><i></i><i></i><i></i></div><div class="code-stream" aria-hidden="true">BTX / HOST / READY / 01<br />NAVY SYSTEM / GOLD SIGNAL<br />CHANNEL SELECTED / PREVIEW MODE</div></div>
+
+  <div class="modal-backdrop" id="about-modal" role="dialog" aria-modal="true" aria-labelledby="about-title" aria-hidden="true">
+    <div class="about-modal">
+      <button class="modal-close-icon" id="modal-close-icon" type="button" aria-label="Close">×</button>
+      <div class="modal-heading"><span class="modal-kicker">IDENTITY / 01</span><span class="modal-line"></span><span class="modal-kicker">BTX STUDIO</span></div>
+      <div class="language-columns">
+        <div class="language-column english-column"><p class="language-label">ENGLISH</p><h2 id="about-title">About Us</h2><div class="gold-rule"></div><p>Programming &amp; Development:<br /><strong>Badr Al-Sharabi</strong></p><p>Contact: <strong>733576038</strong></p></div>
+        <div class="language-column arabic-column" dir="rtl"><p class="language-label">العربية</p><h2>من نحن</h2><div class="gold-rule"></div><p>برمجة وتطوير:<br /><strong>بدر الشرعبي</strong></p><p>للتواصل: <strong>733576038</strong></p></div>
+      </div>
+      <button class="modal-close" id="modal-close" type="button">Close <span>/</span> إغلاق</button>
+    </div>
+  </div>
+    </div>
+    <script src="./main.js" defer></script>
+  </body>
+</html>
